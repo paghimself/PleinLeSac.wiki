@@ -1,0 +1,1 @@
+* Un site ou on peut bet avec une fausse monnaie et mettre de l'argent a la bourse et voir a long terme combien on aurait ou si on avait betté tel somme entre tel date et tel date.
